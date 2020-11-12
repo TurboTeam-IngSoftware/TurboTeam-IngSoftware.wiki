@@ -1,4 +1,4 @@
-##Introducción
+## Introducción
 A partir de su página oficial y todo el contenido que ya provee, el Banco Central de Bolivia quiere expandirse para aumentar una sección educativa y visualmente atractiva para niños, adolescentes, y maestros con el fin de poder brindar conocimiento sobre la economía e historia del país. Esto implica la conceptualización, desarrollo, e implementación de un nuevo módulo por medio de tecnologías web para brindar calidad al sitio y maximizar la facilidad de uso para los usuarios. 
 
 ## Objetivos
