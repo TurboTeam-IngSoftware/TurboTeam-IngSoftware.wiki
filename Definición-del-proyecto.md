@@ -1,3 +1,6 @@
+##Introducción
+A partir de su página oficial y todo el contenido que ya provee, el Banco Central de Bolivia quiere expandirse para aumentar una sección educativa y visualmente atractiva para niños, adolescentes, y maestros con el fin de poder brindar conocimiento sobre la economía e historia del país. Esto implica la conceptualización, desarrollo, e implementación de un nuevo módulo por medio de tecnologías web para brindar calidad al sitio y maximizar la facilidad de uso para los usuarios. 
+
 ## Objetivos
 Creación de una nueva sección del sitio del BCB que presente información económica generada por el mismo en formato pedagógico. La sección creada será preferentemente para niños y jóvenes y también podrá ser utilizada por maestros para explicar temas referidos a la economía e historia del país.
 ## Requerimientos Generales
