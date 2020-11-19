@@ -20,3 +20,6 @@
 ### [Diagrama de Arquitectura General](https://github.com/TurboTeam-IngSoftware/TurboTeam-IngSoftware/wiki/4.-Arquitectura-de-Software#arquitectura-general)
 ### [Diagrama de Front-End](https://github.com/TurboTeam-IngSoftware/TurboTeam-IngSoftware/wiki/4.-Arquitectura-de-Software#arquitectura-front-end)
 ### [Diagrama de Back-End](https://github.com/TurboTeam-IngSoftware/TurboTeam-IngSoftware/wiki/4.-Arquitectura-de-Software#arquitectura-back-end)
+
+## [5. SCRUM](https://github.com/TurboTeam-IngSoftware/TurboTeam-IngSoftware/wiki/5.-SCRUM)
+### [Sprint 1](https://github.com/TurboTeam-IngSoftware/TurboTeam-IngSoftware/wiki/5.-SCRUM#sprint-1)
